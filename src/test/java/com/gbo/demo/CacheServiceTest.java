@@ -2,13 +2,14 @@ package com.gbo.demo;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
+
 import org.junit.jupiter.api.Test;
 
 public class CacheServiceTest {
 
   @Test
   void testPutAndGetValue() throws Exception {
-    CacheService cacheService = new   CacheService();
+    CacheService cacheService = new CacheService();
     cacheService.put("key1", "value1");
 
     String value = cacheService.get("key1");
